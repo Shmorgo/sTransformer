@@ -1,15 +1,17 @@
-shadowsocks-nodejs
+# conceitos
+
+conceitos
 ===========
 
 [![NPM version]][NPM] [![Build Status]][Travis CI]
 
-shadowsocks-nodejs is a node.js port of [shadowsocks].
+conceitos is a node.js port of [shadowsocks].
 
 **Deprecated; please use [Other versions].**
 
 Many people are asking why. Here's why.
 
-- https://github.com/clowwindy/shadowsocks-nodejs/issues/35
+- https://github.com/clowwindy/conceitos/issues/35
 - https://github.com/joyent/node/issues/5949
 
 The GC of node.js sucks.
@@ -92,13 +94,13 @@ Mailing list: http://groups.google.com/group/shadowsocks
 Also see [Troubleshooting]
 
 
-[Build Status]:    https://img.shields.io/travis/clowwindy/shadowsocks-nodejs/master.svg?style=flat
-[Issue Tracker]:   https://github.com/clowwindy/shadowsocks-nodejs/issues?state=open
+[Build Status]:    https://img.shields.io/travis/clowwindy/conceitos/master.svg?style=flat
+[Issue Tracker]:   https://github.com/clowwindy/conceitos/issues?state=open
 [Node stable]:     http://nodejs.org/
 [NPM]:             https://www.npmjs.org/package/shadowsocks
 [NPM version]:     https://img.shields.io/npm/v/shadowsocks.svg?style=flatp
-[Travis CI]:       https://travis-ci.org/clowwindy/shadowsocks-nodejs
+[Travis CI]:       https://travis-ci.org/clowwindy/conceitos
 [shadowsocks]:     https://github.com/clowwindy/shadowsocks
-[Supervisor]:      https://github.com/clowwindy/shadowsocks-nodejs/wiki/Configure-Shadowsocks-nodejs-with-Supervisor
+[Supervisor]:      https://github.com/clowwindy/conceitos/wiki/Configure-conceitos-with-Supervisor
 [Other versions]:  https://github.com/clowwindy/shadowsocks/wiki/Ports-and-Clients
 [Troubleshooting]: https://github.com/clowwindy/shadowsocks/wiki/Troubleshooting
